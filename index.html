@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DanzCode Dev | Fardhan Maulana Zillzan – Full Stack Developer</title>
+  <meta name="description" content="Full Stack Developer profesional. Membangun Website Modern, Cepat & Profesional. Jasa pembuatan website terpercaya se-Indonesia." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── LOADER ── -->
+  <div id="loader">
+    <div class="loader-inner">
+      <span class="loader-brand">DanzCode<em>Dev</em></span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ── NAV ── -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">Danz<span>Code</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">Tentang</a></li>
+      <li><a href="#education">Pendidikan</a></li>
+      <li><a href="#skills">Keahlian</a></li>
+      <li><a href="#stats">Dashboard</a></li>
+      <li><a href="#contact" class="nav-cta">Hubungi</a></li>
+    </ul>
+    <div class="nav-right">
+      <button id="themeToggle" aria-label="Toggle theme">
+        <i class="fas fa-sun" id="themeIcon"></i>
+      </button>
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mm-link">Tentang</a></li>
+      <li><a href="#education" class="mm-link">Pendidikan</a></li>
+      <li><a href="#skills" class="mm-link">Keahlian</a></li>
+      <li><a href="#stats" class="mm-link">Dashboard</a></li>
+      <li><a href="#contact" class="mm-link">Hubungi</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- ── HERO ── -->
+    <section id="hero">
+      <div class="hero-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="grid-lines"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="hero-eyebrow" id="heroEyebrow">
+            <span class="dot-pulse"></span> Available for Projects
+          </p>
+          <h1 class="hero-name" id="heroName">
+            Fardhan<br /><span>Maulana</span><br />Zillzan
+          </h1>
+          <p class="hero-brand" id="heroBrand">DanzCode Dev</p>
+          <p class="hero-tagline" id="heroTagline">
+            Full Stack Developer &mdash; Membangun Website<br class="br-desk" />
+            <span class="highlight">Modern, Cepat &amp; Profesional</span>
+          </p>
+          <div class="hero-actions" id="heroActions">
+            <a href="https://wa.me/6285194100643" target="_blank" rel="noopener" class="btn btn-primary">
+              <i class="fab fa-whatsapp"></i> Chat WhatsApp
+            </a>
+            <a href="#about" class="btn btn-ghost">Lihat Portfolio</a>
+          </div>
+          <div class="hero-badges" id="heroBadges">
+            <span class="badge"><i class="fas fa-code"></i> Frontend</span>
+            <span class="badge"><i class="fas fa-server"></i> Backend</span>
+            <span class="badge"><i class="fas fa-mobile-alt"></i> Responsive</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" id="heroVisual">
+          <div class="profile-ring">
+              <!-- Placeholder profile – replace src with real photo -->
+              <img src="foto-profil.jpg" alt="Fardhan Maulana Zillzan" class="profile-img" id="profileImg" />
+            </div>
+            <div class="ring ring-1"></div>
+            <div class="ring ring-2"></div>
+            <div class="floating-card card-top">
+              <i class="fas fa-star"></i>
+              <div>
+                <strong>55+</strong>
+                <small>Klien Puas</small>
+              </div>
+            </div>
+            <div class="floating-card card-bot">
+              <i class="fas fa-briefcase"></i>
+              <div>
+                <strong>50+</strong>
+                <small>Project Selesai</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-hint">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ── ABOUT ── -->
+    <section id="about">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-label">Tentang Saya</span>
+          <h2>Siapa Saya?</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-story" data-aos="fade-right" data-aos-delay="100">
+            <div class="about-tag">2+ Tahun Pengalaman</div>
+            <p class="about-lead">Belajar sejak bangku <em>SMP</em>, kini menjadi <em>Full Stack Developer</em> profesional.</p>
+            <p class="about-body">
+              Saya memulai perjalanan di dunia digital sejak duduk di bangku SMP, dari rasa penasaran terhadap teknologi hingga mulai belajar membuat website sederhana. Seiring waktu, saya terus mengembangkan kemampuan saya hingga mampu membangun website modern dan interaktif. Dengan konsistensi dan semangat belajar, kini saya fokus sebagai Full Stack Developer yang siap memberikan solusi digital terbaik.
+            </p>
+            <div class="about-stats-mini">
+              <div class="asm-item">
+                <strong>2+</strong>
+                <span>Tahun di IT</span>
+              </div>
+              <div class="asm-item">
+                <strong>50+</strong>
+                <span>Project</span>
+              </div>
+              <div class="asm-item">
+                <strong>55%</strong>
+                <span>Klien Puas</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-contact-card" data-aos="fade-left" data-aos-delay="200">
+            <h3>Kontak Saya</h3>
+            <ul class="contact-list">
+              <li>
+                <a href="https://wa.me/6285194100643" target="_blank" rel="noopener" class="contact-item">
+                  <span class="ci-icon whatsapp"><i class="fab fa-whatsapp"></i></span>
+                  <div>
+                    <strong>WhatsApp</strong>
+                    <small>+62 851-9410-0643</small>
+                  </div>
+                  <i class="fas fa-arrow-right ci-arrow"></i>
+                </a>
+              </li>
+              <li>
+                <a href="mailto:danzcodestudio@gmail.com" class="contact-item">
+                  <span class="ci-icon email"><i class="fas fa-envelope"></i></span>
+                  <div>
+                    <strong>Email</strong>
+                    <small>danzcodestudio@gmail.com</small>
+                  </div>
+                  <i class="fas fa-arrow-right ci-arrow"></i>
+                </a>
+              </li>
+              <li>
+                <div class="contact-item no-link">
+                  <span class="ci-icon location"><i class="fas fa-map-marker-alt"></i></span>
+                  <div>
+                    <strong>Lokasi</strong>
+                    <small>Indonesia, Pontianak, Kalimantan Barat</small>
+                  </div>
+                </div>
+              </li>
+            </ul>
+            <a href="https://wa.me/6285194100643" target="_blank" rel="noopener" class="btn btn-primary btn-full">
+              <i class="fab fa-whatsapp"></i> Mulai Project Sekarang
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── EDUCATION ── -->
+    <section id="education">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-label">Riwayat Pendidikan</span>
+          <h2>Perjalanan Akademik</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="tl-dot"><i class="fas fa-graduation-cap"></i></div>
+            <div class="tl-content">
+              <div class="tl-year">2021 – 2024</div>
+              <h3>MTsN 1 Putussibau</h3>
+              <p>Kapuas Hulu, Kalimantan Barat</p>
+              <span class="tl-badge">Sekolah Menengah Pertama</span>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+            <div class="tl-dot"><i class="fas fa-school"></i></div>
+            <div class="tl-content">
+              <div class="tl-year">2024 – 2027</div>
+              <h3>SMAN 1 Mempawah Hilir</h3>
+              <p>Mempawah, Kalimantan Barat</p>
+              <span class="tl-badge">Sekolah Menengah Atas</span>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+            <div class="tl-dot tl-dot-active"><i class="fas fa-university"></i></div>
+            <div class="tl-content">
+              <div class="tl-year">*** – Sekarang</div>
+              <h3>Universitas</h3>
+              <p>Kalimantan Barat &nbsp;<span class="censored-badge">Privat</span></p>
+              <span class="tl-badge tl-badge-active">Aktif Kuliah</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SKILLS & SERVICES ── -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-label">Keahlian & Layanan</span>
+          <h2>Apa yang Saya Bisa?</h2>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Tech Skills -->
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="sk-icon"><i class="fab fa-html5"></i></div>
+            <h4>HTML & CSS</h4>
+            <p>Markup semantik & styling modern dengan animasi halus.</p>
+            <div class="sk-bar"><div class="sk-fill" data-pct="90"></div></div>
+          </div>
+
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="150">
+            <div class="sk-icon"><i class="fab fa-js-square"></i></div>
+            <h4>JavaScript</h4>
+            <p>Interaktivitas, DOM manipulation, dan logic frontend.</p>
+            <div class="sk-bar"><div class="sk-fill" data-pct="85"></div></div>
+          </div>
+
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="sk-icon"><i class="fab fa-react"></i></div>
+            <h4>React / Vue</h4>
+            <p>SPA modern dengan component-based architecture.</p>
+            <div class="sk-bar"><div class="sk-fill" data-pct="80"></div></div>
+          </div>
+
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="250">
+            <div class="sk-icon"><i class="fab fa-node-js"></i></div>
+            <h4>Node.js / PHP</h4>
+            <p>Backend robust, REST API, dan server-side logic.</p>
+            <div class="sk-bar"><div class="sk-fill" data-pct="78"></div></div>
+          </div>
+
+          <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="sk-icon"><i class="fas fa-database"></i></div>
+            <h4>Database</h4>
+            <p>MySQL, MongoDB, dan manajemen data skala produksi.</p>
+            <div class="sk-bar"><div class="sk-fill" data-pct="75"></div></div>
+          </div>
+
+          <!-- Service Hover Card -->
+          <div class="skill-card service-card" data-aos="fade-up" data-aos-delay="350">
+            <div class="service-default">
+              <div class="sk-icon service-icon"><i class="fas fa-laptop-code"></i></div>
+              <h4>Jasa Pembuatan Website 👇🏻</h4>
+              <p>Solusi digital terpercaya untuk bisnis Anda — dari landing page hingga aplikasi web.</p>
+            </div>
+            <div class="service-hover">
+              <i class="fas fa-rocket service-hover-icon"></i>
+              <p>Siap membantu bisnis Anda go digital!</p>
+              <a href="https://wa.me/6285194100643?text=Halo%20DanzCode%20Dev%2C%20saya%20tertarik%20dengan%20jasa%20pembuatan%20website" target="_blank" rel="noopener" class="btn btn-primary">
+                Pesan Sekarang
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tech Stack Marquee -->
+        <div class="marquee-wrap" data-aos="fade-up" data-aos-delay="100">
+          <div class="marquee-track">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span>
+            <span>Vue.js</span><span>Node.js</span><span>PHP</span><span>Laravel</span>
+            <span>MySQL</span><span>MongoDB</span><span>Git</span><span>Figma</span>
+            <span>Tailwind</span><span>Bootstrap</span><span>REST API</span>
+            <!-- Duplicate for seamless loop -->
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span>
+            <span>Vue.js</span><span>Node.js</span><span>PHP</span><span>Laravel</span>
+            <span>MySQL</span><span>MongoDB</span><span>Git</span><span>Figma</span>
+            <span>Tailwind</span><span>Bootstrap</span><span>REST API</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── STATS DASHBOARD ── -->
+    <section id="stats">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-label">Live Dashboard</span>
+          <h2>Statistik & Status</h2>
+        </div>
+
+        <div class="dashboard-grid">
+          <!-- Status Card -->
+          <div class="dash-card dash-status" data-aos="fade-up" data-aos-delay="100">
+            <div class="dash-status-dot"></div>
+            <p class="dash-label">Status</p>
+            <h3 class="dash-value">Full Time<br/>Developer</h3>
+            <p class="dash-sub">Open for Collaboration</p>
+          </div>
+
+          <!-- Projects -->
+          <div class="dash-card" data-aos="fade-up" data-aos-delay="150">
+            <div class="dash-icon"><i class="fas fa-briefcase"></i></div>
+            <p class="dash-label">Total Project</p>
+            <h3 class="dash-value counter" data-target="25">0</h3>
+            <p class="dash-sub">+<span class="counter" data-target="3">0</span> bulan ini</p>
+          </div>
+
+          <!-- Client Satisfaction -->
+          <div class="dash-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="dash-icon"><i class="fas fa-smile"></i></div>
+            <p class="dash-label">Klien Puas</p>
+            <div class="radial-wrap">
+              <svg class="radial-svg" viewBox="0 0 80 80">
+                <circle class="radial-bg" cx="40" cy="40" r="32"/>
+                <circle class="radial-fill" cx="40" cy="40" r="32" id="radialFill"/>
+              </svg>
+              <span class="radial-text" id="radialText">0%</span>
+            </div>
+            <p class="dash-sub">dari semua klien</p>
+          </div>
+
+          <!-- Work Hours -->
+          <div class="dash-card" data-aos="fade-up" data-aos-delay="250">
+            <div class="dash-icon"><i class="fas fa-clock"></i></div>
+            <p class="dash-label">Jam Kerja Hari Ini</p>
+            <h3 class="dash-value" id="workClock">00:00:00</h3>
+            <p class="dash-sub">Real-time tracker</p>
+          </div>
+
+          <!-- Total Work Hours -->
+          <div class="dash-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="dash-icon"><i class="fas fa-hourglass-half"></i></div>
+            <p class="dash-label">Total Jam Project</p>
+            <h3 class="dash-value"><span class="counter" data-target="480">0</span>+</h3>
+            <p class="dash-sub">jam pengerjaan total</p>
+          </div>
+
+          <!-- Experience -->
+          <div class="dash-card" data-aos="fade-up" data-aos-delay="350">
+            <div class="dash-icon"><i class="fas fa-calendar-alt"></i></div>
+            <p class="dash-label">Pengalaman</p>
+            <h3 class="dash-value"><span class="counter" data-target="2">0</span>+</h3>
+            <p class="dash-sub">tahun di dunia IT</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CTA / CONTACT ── -->
+    <section id="contact">
+      <div class="container">
+        <div class="cta-box" data-aos="zoom-in">
+          <div class="cta-glow"></div>
+          <span class="section-label">Mulai Sekarang</span>
+          <h2>Punya Project? Ayo Diskusikan!</h2>
+          <p>Saya siap membantu Anda membangun website profesional yang sesuai kebutuhan bisnis. Gratis konsultasi!</p>
+          <div class="cta-actions">
+            <a href="https://wa.me/6285194100643?text=Halo%20DanzCode%20Dev%2C%20saya%20ingin%20konsultasi%20project" target="_blank" rel="noopener" class="btn btn-primary btn-lg">
+              <i class="fab fa-whatsapp"></i> Chat via WhatsApp
+            </a>
+            <a href="mailto:danzcodestudio@gmail.com" class="btn btn-ghost btn-lg">
+              <i class="fas fa-envelope"></i> Kirim Email
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="nav-logo">Danz<span>Code</span></span>
+          <p>Full Stack Developer &mdash; Solusi digital modern untuk bisnis Indonesia.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#about">Tentang</a>
+          <a href="#education">Pendidikan</a>
+          <a href="#skills">Keahlian</a>
+          <a href="#stats">Dashboard</a>
+        </div>
+        <div class="footer-socials">
+          <a href="https://wa.me/6285194100643" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="mailto:danzcodestudio@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 DanzCode Dev. Crafted with <i class="fas fa-heart"></i> by Fardhan Maulana Zillzan.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
